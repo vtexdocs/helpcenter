@@ -349,6 +349,36 @@ to = "/es/docs/tutorials/vtex-intelligent-search-configuracion-multidioma"
 
 [[redirects]]
 force = true
+from = "/pt/docs/tutorials/intelligent-search-busca-semantica-beta"
+status = 308
+to = "/pt/docs/tutorials/intelligent-search-busca-semantica"
+
+[[redirects]]
+force = true
+from = "/en/docs/tutorials/intelligent-search-semantic-search-beta"
+status = 308
+to = "/en/docs/tutorials/intelligent-search-semantic-search"
+
+[[redirects]]
+force = true
+from = "/docs/tutorials/intelligent-search-semantic-search-beta"
+status = 308
+to = "/en/docs/tutorials/intelligent-search-semantic-search"
+
+[[redirects]]
+force = true
+from = "/es/docs/tutorials/intelligent-search-busqueda-semantica-beta"
+status = 308
+to = "/es/docs/tutorials/intelligent-search-busqueda-semantica"
+
+[[redirects]]
+force = true
+from = "/es/docs/tutorials/intelligent-search-busca-semantica-beta"
+status = 308
+to = "/es/docs/tutorials/intelligent-search-busqueda-semantica"
+
+[[redirects]]
+force = true
 from = "/pt/docs/tutorials/exportar-e-importar-especificacoes-de-produto-e-de-sku"
 status = 308
 to = "/docs/tutorials/importar-e-exportar-especificacoes-de-produtos-via-planilha"
