@@ -17728,6 +17728,30 @@
         "to": "/es/docs/tracks/flujo-de-pago-por-tarjeta-de-credito"
       },
       {
+        "from": "/pt/docs/tutorials/tablets-homologados-uso-totens-aplicativo-indeva",
+        "to": "/pt/docs/tracks/pre-requisitos-para-usar-o-vtex-sales-app"
+      },
+      {
+        "from": "/pt/tutorial/tablets-homologados-uso-totens-aplicativo-indeva",
+        "to": "/pt/docs/tracks/pre-requisitos-para-usar-o-vtex-sales-app"
+      },
+      {
+        "from": "/en/docs/tutorials/approved-tablets-use-totems-indeva-app",
+        "to": "/en/docs/tracks/prerequisites-for-using-vtex-sales-app"
+      },
+      {
+        "from": "/en/tutorial/approved-tablets-use-totems-indeva-app",
+        "to": "/en/docs/tracks/prerequisites-for-using-vtex-sales-app"
+      },
+      {
+        "from": "/es/docs/tutorials/tablets-homologadas-uso-totems-aplicacion-indeva",
+        "to": "/es/docs/tracks/requisitos-previos-para-usar-vtex-sales-app"
+      },
+      {
+        "from": "/es/tutorial/tablets-homologadas-uso-totems-aplicacion-indeva",
+        "to": "/es/docs/tracks/requisitos-previos-para-usar-vtex-sales-app"
+      },
+      {
         "from": "/pt/docs/tutorials/como-funciona-a-integracao-do-mercado-livre",
         "to": "/pt/docs/tutorials/mercado-livre"
       },
