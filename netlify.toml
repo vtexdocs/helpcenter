@@ -1177,6 +1177,30 @@ to = "/es/docs/tracks/instalar-la-aplicacion-meta-business-extension-e-conversio
 
 [[redirects]]
 force = true
+from = "/pt/docs/tracks/pre-requisitos-para-usar-o-vtex-sales-app"
+status = 308
+to = "/pt/docs/tracks/requisitos-tecnicos-para-usar-o-vtex-sales-app"
+
+[[redirects]]
+force = true
+from = "/en/docs/tracks/prerequisites-for-using-vtex-sales-app"
+status = 308
+to = "/en/docs/tracks/technical-requirements-for-using-vtex-sales-app"
+
+[[redirects]]
+force = true
+from = "/docs/tracks/prerequisites-for-using-vtex-sales-app"
+status = 308
+to = "/docs/tracks/technical-requirements-for-using-vtex-sales-app"
+
+[[redirects]]
+force = true
+from = "/es/docs/tracks/requisitos-previos-para-usar-vtex-sales-app"
+status = 308
+to = "/es/docs/tracks/requisitos-tecnicos-para-usar-vtex-sales-app"
+
+[[redirects]]
+force = true
 from = "/pt/docs/tutorials/integracao-com-o-facebook-business-extension-fbe"
 status = 308
 to = "/pt/docs/tracks/integracao-com-o-meta-business-extension"
