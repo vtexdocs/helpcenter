@@ -1197,7 +1197,7 @@ to = "/docs/tracks/technical-requirements-for-using-vtex-sales-app"
 force = true
 from = "/es/docs/tracks/requisitos-previos-para-usar-vtex-sales-app"
 status = 308
-to = "/es/docs/tracks/requisitos-tecnicos-para-usar-vtex-sales-app"
+to = "/es/docs/tracks/requisitos-tecnicos-para-utilizar-vtex-sales-app"
 
 [[redirects]]
 force = true
